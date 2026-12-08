@@ -1,0 +1,23 @@
+# Python
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets (password aur keys, kabhi push nahi karni)
+.env
+backend/.env
+
+# Node
+frontend/node_modules/
+node_modules/
+frontend/dist/
+
+# Uploads (admin ki upload ki hui images)
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+
+# Editor aur system files
+.vscode/
+.DS_Store
+Thumbs.db
